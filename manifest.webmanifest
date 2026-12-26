@@ -1,0 +1,14 @@
+{
+  "name": "SHA256 Hash Calculator",
+  "short_name": "SHA256",
+  "description": "Hash text and files with SHA-256, SHA-384 and SHA-512 on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B1426",
+  "theme_color": "#0B1426",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

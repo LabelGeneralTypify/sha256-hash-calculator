@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>SHA256 Hash Calculator for Text and Files (works offline)</title>
+<meta name="description" content="SHA256 hash calculator that runs in your browser. Hash text or a file with SHA-256, SHA-384 or SHA-512 and compare it with a published checksum.">
+<meta name="theme-color" content="#0B1426">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+<h1>SHA256 Hash Calculator</h1>
+<p>Text and files are hashed on this device and are not uploaded. <span id="offline"></span></p>
+
+<label for="text">Text (hashed as UTF-8)</label>
+<textarea id="text" rows="4" spellcheck="false" autocomplete="off"></textarea>
+
+<div id="drop">
+<label for="file">Or choose a file, or drop one here</label>
+<input type="file" id="file">
+</div>
+
+<p id="status" role="status"></p>
+
+<section>
+<h2>SHA-256</h2>
+<output id="hex256"></output>
+<button type="button" data-copy="hex256">Copy</button>
+<output id="b64256" class="b64"></output>
+<button type="button" data-copy="b64256">Copy</button>
+</section>
+
+<section>
+<h2>SHA-384</h2>
+<output id="hex384"></output>
+<button type="button" data-copy="hex384">Copy</button>
+<output id="b64384" class="b64"></output>
+<button type="button" data-copy="b64384">Copy</button>
+</section>
+
+<section>
+<h2>SHA-512</h2>
+<output id="hex512"></output>
+<button type="button" data-copy="hex512">Copy</button>
+<output id="b64512" class="b64"></output>
+<button type="button" data-copy="b64512">Copy</button>
+</section>
+
+<label for="expected">Expected hash or checksum line</label>
+<textarea id="expected" rows="3" spellcheck="false" autocomplete="off"></textarea>
+<p id="verdict" role="status"></p>
+</main>
+</body>
+</html>
